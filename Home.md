@@ -9,8 +9,8 @@
 ## Répartition des tâches
 
 
-| Service | Analyse | Config | Sécu   | Documentation | Date Réalisation   |
-| ------- | ------- | ------ | ------ | ------------- | ------------------ |
+| Service | Analyse | Configuration | Sécurisation  | Documentation | Date Réalisation   |
+| ------- | ------- | ------------- | ------------- | ------------- | ------------------ |
 | VoIP    |         |  | | | Analyse : <br> Config : <br>Doc : <br>Sécu : |
 | Services Internes |  | | | | Analyse : <br> Config : <br>Doc : <br>Sécu : |
 | Web     |  |  |  | | Analyse : <br> Config : <br>Doc : <br>Sécu : |
