@@ -1,7 +1,7 @@
 # Wiki
 * [Home](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki)
 # A) Service DNS Public
-* [Analyse Service]
+* [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-DNS-Public)
 * [Etat de configuration du service]
 * [Documentation du service]
 * [Sécurisation du service]
