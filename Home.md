@@ -9,11 +9,11 @@
 ## Répartition des tâches
 
 
-| Service | Analyse | Configuration | Sécurisation  | Documentation | Date Réalisation   |
-| ------- | ------- | ------------- | ------------- | ------------- | ------------------ |
-| VoIP    |         |  | | | Analyse : <br> Config : <br>Doc : <br>Sécu : |
-| Services Internes |  | | | | Analyse : <br> Config : <br>Doc : <br>Sécu : |
-| Web     |  |  |  | | Analyse : <br> Config : <br>Doc : <br>Sécu : |
-| DNS     |  |  | | | Analyse : <br> Config : <br>Doc : <br>Sécu : |
-| Mail    |  |  | | | Analyse : <br> Config : <br>Doc : <br>Sécu : |
-| Gestion Proto |  | | | | Analyse : <br> Config : <br>Doc : <br>Sécu : |
+| Service | Analyse | Configuration | Documentation  | Sécurisation | Date Réalisation   |
+| ------- | ------- | ------------- | -------------- | ------------ | ------------------ |
+| VoIP    |    Cédric     | Alexis | Alexis | Arthur | Analyse : <br> Config : <br>Doc : <br>Sécu : Fin du projet|
+| Services Internes | Alexis | Arthur | Alexis | Cédric | Analyse : <br> Config : 22/04 <br>Doc : <br>Sécu : |
+| Web     | Alexis | Arthur | Cédric | Cédric| Analyse : <br> Config : 22/04 <br>Doc : <br>Sécu : |
+| DNS     | Arthur | Cédric | Cédric | Alexis | Analyse : 25/03 <br> Config : <br>Doc : <br>Sécu : |
+| Mail    | Arthur | Cédric | Arthur| Alexis | Analyse : 25/03 <br> Config : <br>Doc : 29/05 <br>Sécu : |
+| Gestion Proto | Cédric | Alexis | Arthur | Arthur | Analyse : <br> Config : <br>Doc : 29/05 <br>Sécu : Fin du projet|
