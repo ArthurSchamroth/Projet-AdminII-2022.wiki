@@ -7,13 +7,12 @@ Elements necessaire au bon fonctionnement de l'intranet de l'entreprise :
 > * Une base de données
 
 # Solutions Disponibles
-La solutions serait de mettre en place un soa, résolveur et un serveur web.
+
+Les solutions pour installer ces services : 
 
 Plusieurs logiciel pour le DNS sont disponibles : Bind, PowerDNS, djbDNS, ...
-
-Plusieurs logiciel pour le web sont disponibles : Apache, Nginx, Lamp, ...
-
-Plusieurs logiciel pour la base de données sont disponibles : mysql, sqlite, ...
+Plusieurs logiciel pour le Web sont disponibles : Apache, Nginx, Lamp, ...
+Plusieurs logiciel pour la Base de données sont disponibles : mysql, sqlite, ...
 
 Solution choisie
 La solution pour laquelle nous avons opté sera la solution Bind. Pour ce que le client demande, il suffit. De plus bind est plus mature que powerDNS donc on peut retrouver plus de documentation sur celui-ci.
