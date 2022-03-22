@@ -18,7 +18,7 @@ Les solutions pour installer ces services :
 
 1. DNS     
 
-| Solution | SOA     | Serveur récursif | IPV6 | DNSSEC | OS              | Documentation |
+| Solutions | SOA     | Serveur récursif | IPV6 | DNSSEC | OS              | Documentation |
 |----------|---------|------------------|------|--------|-----------------|---------------|
 | Bind9    | Total   | Oui              | Oui  | Oui    | Multiplateforme | Complète      |
 | PowerDNS | Total   | Oui              | Oui  | Oui    | Linux           | Complète      |
@@ -36,6 +36,8 @@ Les solutions pour installer ces services :
 | Nginx     | Très performant gràce à l'implémentation des porcessus travailleurs. Connu pour être un programme très leger entre autres grâce à la configuration centralisée.                                  | Linux/Unix         | Gratuit, support supplémentaire disponible de la société Nginx moyennant paiement  | Complète       | Oui     | Oui  | Oui             |
 
 => Solution choisie : Nginx
+
+3. Base de donnée
 
 
 #	BIND	PowerDNS
