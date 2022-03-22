@@ -16,7 +16,7 @@
 * [Documentation du service]
 * [Sécurisation du service]
 # D) Services Internes
-* [Analyse Service]
+* [Analyse Intranet](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-Intranet)
 * [Etat de configuration du service]
 * [Documentation du service]
 * [Sécurisation du service]
