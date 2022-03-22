@@ -26,8 +26,11 @@ Les solutions pour installer ces services :
 | Unbound  | Partiel | Oui              | Oui  | Oui    | Multiplateforme | Limitée       |   
 
 
-Solution choisie
-La solution pour laquelle nous avons opté sera la solution Bind. Pour ce que le client demande, il suffit. De plus bind est plus mature que powerDNS donc on peut retrouver plus de documentation sur celui-ci.
+=> Solution choisie : Bind9
+
+2. Web 
+
+
 
 #	BIND	PowerDNS
 Popularité	Plus mature donc plus de documentation	PowerDNS est en expansion
