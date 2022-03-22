@@ -1,9 +1,12 @@
-Besoins techniques
-SOA
-résolveur
-un serveur web
-Une base de données
-Solutions Disponibles
+# Besoins techniques
+
+Elements necessaire au bon fonctionnement de l'intranet de l'entreprise :
+> * Un SOA
+> * Un résolveur
+> * Un serveur web
+> * Une base de données
+
+# Solutions Disponibles
 La solutions serait de mettre en place un soa, résolveur et un serveur web.
 
 Plusieurs logiciel pour le DNS sont disponibles : Bind, PowerDNS, djbDNS, ...
