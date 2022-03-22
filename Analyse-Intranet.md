@@ -28,8 +28,12 @@ Les solutions pour installer ces services :
 
 => Solution choisie : Bind9
 
-2. Web 
+2. Web  
 
+| Solutions | Performances                                                                                                                                                                                     | Plateformes        | Prix                                                                               | Documentation  | SSL/TLS | IPV6 | Virtual hosting |
+|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|------------------------------------------------------------------------------------|----------------|---------|------|-----------------|
+| Apache    | Performant, mais pas léger pour le système. Ceci est dû à cause de la configuration décentralisé avec les fichiers .htaccess qu'on peut trouver dans tous les dossiers avec des pages statiques. | Linux/Windows/Unix | Gratuit                                                                            | Ultra complète | Oui     | Oui  | Oui             |
+| Nginx     | Très performant gràce à l'implémentation des porcessus travailleurs. Connu pour être un programme très leger entre autres grâce à la configuration centralisée.                                  | Linux/Unix         | Gratuit, support supplémentaire disponible de la société Nginx moyennant paiement  | Complète       | Oui     | Oui  | Oui             |
 
 
 #	BIND	PowerDNS
