@@ -14,6 +14,18 @@ Les solutions pour installer ces services :
 * > Plusieurs logiciel pour le Web sont disponibles : Apache, Nginx, Lamp, ...
 * > Plusieurs logiciel pour la Base de données sont disponibles : mysql, sqlite, ...
 
+# Comparatif
+
+1. DNS     
+
+| Solution | SOA     | Serveur récursif | IPV6 | DNSSEC | OS              | Documentation |
+|----------|---------|------------------|------|--------|-----------------|---------------|
+| Bind9    | Total   | Oui              | Oui  | Oui    | Multiplateforme | Complète      |
+| PowerDNS | Total   | Oui              | Oui  | Oui    | Linux           | Complète      |
+| Dnsmasq  | Partiel | Oui              | Oui  | Oui    | Linux           | Limitée       |
+| Unbound  | Partiel | Oui              | Oui  | Oui    | Multiplateforme | Limitée       |   
+
+
 Solution choisie
 La solution pour laquelle nous avons opté sera la solution Bind. Pour ce que le client demande, il suffit. De plus bind est plus mature que powerDNS donc on peut retrouver plus de documentation sur celui-ci.
 
