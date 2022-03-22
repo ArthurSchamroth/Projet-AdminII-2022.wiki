@@ -1,6 +1,6 @@
 # Besoins Techniques
-Pour la mise en place de ce service, l'intégration d'un service DNS externe sera nécessaire, en effet celui-ci permettra l'accès aux requêtes internet externes à l'entreprise. Le responsable de ce service devra ainsi gérer l'intégration d'un résolveur ainsi que celle d'un SOA (et donc de son fichier de zone).<br>
-Suite à cela, il faudra également mettre en pace le sous-domaine ephec-ti.be qui permettra l'accès aux deux sites de l'entreprise.<br>
+Pour la mise en place de ce service, l'intégration d'un service DNS externe sera nécessaire, en effet celui-ci permettra l'accès aux requêtes internet externes à l'entreprise.<br>
+Suite à cela, il faudra également mettre en pace le sous-domaine ephec-ti.be qui permettra l'accès aux deux sites de l'entreprise (portail web public et site de vente en ligne pour les revendeurs).<br>
 Les technologies choisies seront développées plus tard et dans d'autres analyses de services.<br>
 
 # Identification et comparaisons des solutions possibles 
