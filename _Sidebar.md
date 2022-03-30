@@ -6,7 +6,7 @@
 * [Documentation du service]
 * [Sécurisation du service]
 # B) Service Web Public
-* [Analyse Service]
+* [Analyse Web](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-Web)
 * [Etat de configuration du service]
 * [Documentation du service]
 * [Sécurisation du service]
