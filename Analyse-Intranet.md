@@ -53,7 +53,7 @@ Les solutions pour installer ces services :
 * Installation de Bind (pour le SOA)__
 * Création du fichier de zone pour la zone du NS ainsi que la zone reverse
 * Création du fichier de named.conf.local pour ajouter le chemin du fichier de zone
-* Création du fichier 128.16.172.in-addr.arpa pour ajouter les zones reverse.
+* Création du fichier xx.xx.xx.in-addr.arpa pour ajouter les zones reverse.
 * Création du fichier woodytoys.intern pour ajouter les zones.
 * Modification de named.conf.option pour répondre que aux requêtes concernées.
 * Installation d'un autre serveur Bind (pour le résolveur)
