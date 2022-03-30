@@ -39,6 +39,12 @@ Les solutions pour installer ces services :
 
 3. Base de donnée
 
+| Solutions | Prix                                  | Popularité                                                       | Sécurité                                                            |
+|-----------|---------------------------------------|------------------------------------------------------------------|---------------------------------------------------------------------|
+| Mysql     | Gratuit - Solution commercial payante | Plus mature donc plus de documentation et plus simple a utiliser | Niveau de sécurité du mot de passe et gestion de droits utilisateur |
+| Sqlite    | Gratuit                               | Moins populaire                                                  | Sqlite n'a pas de gestion des utilisateurs                          |
+
+=> Solution choisie : MySql
 
 #	BIND	PowerDNS
 Popularité	Plus mature donc plus de documentation	PowerDNS est en expansion
