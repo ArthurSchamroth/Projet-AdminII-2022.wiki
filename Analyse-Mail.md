@@ -2,8 +2,8 @@
 L'entreprise souhaiterait fournir et intégrer différentes adresses mails :
 * Une adresse mail par employé sous le format "nom.prenom@woodytoys.be",
 * Ainsi que deux adresses mails génériques :
-  * "contact@woodytoys.be" qui redirige directement chez la secrétaire,
-  * "b2@woodytoys.be" qui redirige vers les commerciaux.
+  * "contact@woodytoys.be" qui redirige directement chez le secrétaire,
+  * "b2b@woodytoys.be" qui redirige vers les commerciaux.
 
 Tous les employés devront ainsi pouvoir consulter leur courrier électronique, et en envoyer, depuis leurs postes de travail, mais également en déplacement ou à domicile. 
 
@@ -27,9 +27,44 @@ Une multitude de serveurs de messagerie s'offre à nous, mais voici ceux sur les
 |      | Axigen | Citadel | Postfix  | Surgemail  |
 | ---- | ------ | ------- | -------- | ---------- | 
 | SMTP | Oui | Oui | Oui | Oui |
-| POP3 | Oui | Oui | Oui | Oui |
-| IMAP | Oui | Oui | Oui | Oui |
+| POP3 | Oui | Oui | Oui (Via le service lié Dovecot) | Oui |
+| IMAP | Oui | Oui | Oui (Via le service lié Dovecot) | Oui |
 | Documentation | Semble faible | Semble faible | Semble assez complète | Semble assez complète |
 | Coût | Gratuit, mais vite limité | Version d'essai gratuite (limité dans le temps) | Gratuit | Gratuit mais très limité |
 | IPv6 | Oui | Oui | Oui | Oui |
 | Linux | Oui | Oui | Oui | Oui |
+
+# Choix et justification
+Nous n'avons pas réellement relever de défaut à Postfix et nous avons donc décider de l'utiliser pour la configuration de notre service mail.<br>
+Sa principale qualité est sa popularité et sa documentation. Il s'agit sans nul doute de la documentation la plus complète que nous ayons trouvé lors de nos recherches. <br>
+De plus, le fait qu'aucune limite de temps, ni de nombre d'utilisateurs, contrairement aux autres serveurs, ne nous soit imposé représente un véritable plus dans notre choix.<br> 
+Possédant une administration simple, il est assez simple et rapide à configurer ainsi qu'à sécuriser.
+
+# Configuration
+* Installation et configuration de Postfix, c'est à dire le configurer en tant que serveur SMTP.
+* Installation et configuration de Dovecot (lié à Postfix), c'est à dire le configurer en tant que serveur POP3 et IMAP.
+* Créer les différentes adresses mails : 
+    * une adresse nom.prenom@woodytoys.be par employé, 
+    * une adresse pour le secrétariat contact@woodytoys.be (et rediriger les mails vers b2b@woodytoys.be
+* Créer un dictionnaire associant chaque boite mail à un gestion centralisée des entités
+* Configurer le serveur afin de rendre les mails consultables (de façon incrémentale) : 
+    * Mailbox pour le serveur,
+    * POP et IMAP pour l'entreprise,
+    * POP et IMAP pour l'extérieur de l'entreprise.
+* Configurer le serveur afin de pouvoir envoyer des mails (de façon incrémentale) : 
+    * Depuis entreprise vers entreprise,
+    * Depuis entreprise vers extérieur,
+    * Depuis extérieur vers entreprises.
+* Intégrer service mail pour l'IPv6
+* Préciser le MX dans le SOA externe (afin de lier un nom de domaine à un serveur mail)
+* Donner un port forward dans le firewall afin de rediriger les accès aux mails vers le serveur mail.
+
+# Sources 
+* https://en.wikipedia.org/wiki/Comparison_of_mail_servers
+* https://cloudzy.com/5-best-mail-servers-for-linux/#5-_Citadel
+* https://www.postfix.org/BASIC_CONFIGURATION_README.html
+* https://en.wikipedia.org/wiki/Dovecot_(software)
+
+_Schamroth Arthur_
+
+   
