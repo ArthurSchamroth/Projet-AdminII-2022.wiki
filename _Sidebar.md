@@ -11,7 +11,7 @@
 * [Documentation du service]
 * [Sécurisation du service]
 # C) Service Mail
-* [Analyse Service]
+* [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-Mail)
 * [Etat de configuration du service]
 * [Documentation du service]
 * [Sécurisation du service]
