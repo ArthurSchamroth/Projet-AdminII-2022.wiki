@@ -29,3 +29,7 @@ Pour notre client, le choix du VoIP possède plusieurs avantages par rapport a l
 ## Les solutions VoIP disponible : 
 
 Voici les différentes technologies trouvées après quelques recherches : 
+
+
+Sauce : 
+[Aperçu des logiciels de téléphonie Open Source](https://sip.goffinet.org/voip/telephonie-logiciels-open-source/)
