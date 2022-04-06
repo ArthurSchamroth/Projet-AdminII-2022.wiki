@@ -15,8 +15,17 @@ Dernièrement, les employées ont accès une boite vocale personnelle.
 
 Chose importante, Woodytoys est sur le point de racheter une entreprise concurrente, il faut donc reflechir au fait que les 2 réseaux téléphoniques soient accessibles tout en minimisant les différents changements.
 
-Il faut également prévoir un système de visio-conférence et un système de passerelle SIP vers la téléphonie classique.
+Il faut également prévoir un système de visio-conférence et un système de passerelle SIP vers la téléphonie classique. 
+
+Nous utiliserons pour ce cas un serveur IPBX qui se chargera de traduire les numéros grace a leurs annuaire de tout les téléphone / utilisateur ainsi que leurs adresse SIP correspondantes.
 
 
 # Identification et comparaison des solutions possibles
-# 
+## VoIP
+Nous allons utiliser un protocole VoIP (Voice over Internet Protocole), qui permet la transmissions de voix sur les reseaux compatibles IP. Cela fonctionne via Internet mais aussi via les réseaux internes (LAN). L'avantage d'utiliser cela a la place de la téléphonie classique, viens du fait qu'il existe des solutions gratuite, pour des appels a l'international via internet notamment, le cout de maintenance /  mise en place est faible par rapport a la téléphonie classique, mais cependant il ne peut etre utilisé sans connexion.
+
+Pour notre client, le choix du VoIP possède plusieurs avantages par rapport a la téléphonie classique.
+
+## Les solutions VoIP disponible : 
+
+Voici les différentes technologies trouvées après quelques recherches : 
