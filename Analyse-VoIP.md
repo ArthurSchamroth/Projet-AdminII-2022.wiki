@@ -33,5 +33,7 @@ Voici les différentes technologies trouvées après quelques recherches :
 
 Sauce : 
 [Aperçu des logiciels de téléphonie Open Source](https://sip.goffinet.org/voip/telephonie-logiciels-open-source/)
+
 [Comparison of VoIP software](https://en.wikipedia.org/wiki/Comparison_of_VoIP_software)
+
 [Wikipedia Asterisk (PBX)](https://en.wikipedia.org/wiki/Asterisk_(PBX))
