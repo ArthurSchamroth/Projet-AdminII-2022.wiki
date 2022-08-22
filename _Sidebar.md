@@ -2,7 +2,7 @@
 * ## [Home](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki)
 * ## [Article Z-Wave - Arthur Schamroth](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki)
 # A) Service DNS
-* [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-DNS-Public)
+* [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-DNS)
 * [Etat de configuration du service]
 * [Documentation du service]
 * [Sécurisation du service]
