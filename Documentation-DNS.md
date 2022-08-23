@@ -87,5 +87,6 @@ Nous aurions pu ici fusionner les deux fichiers named.conf mais nous avons déci
 ### Ajout d'une machine et d'une zone
 Afin de modifier/ajouter/supprimer une machine faisant partie du sous-domaine, il est nécessaire de modifier/supprimer ou d'ajouter des ressources records dans le fichier de zone "mes-b2.ephec-ti.be". Si nous voulons par exemple ajouter le site test.ephec-ti.be qui correspond à l'adresse IP 1.2.3.4, il faut ajouter test IN A 1.2.3.4 dans ce fichier de zone (le A correspond ici au fait qu'il s'agisse d'une adresse Ipv4).<br/>
 Après avoir modifié le fichier de zone, il est important de mettre à jour le Serial, soit de l'incrémenter de un, soit de le mettre à la date du jour. <br/>
-Dans l'objectif d'ajouter 
+
+_Schamroth Arthur_
 
