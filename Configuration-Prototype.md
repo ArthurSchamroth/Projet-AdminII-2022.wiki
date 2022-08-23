@@ -20,6 +20,7 @@ Je me suis également imposé comme principe de réaliser des commits avec un no
 Également, j'ai essayé de commenter au maximum les différents fichiers afin de faciliter la compréhension de ces derniers en cas de reprise du projet par une personne tiers.
 
 ## Présentation de l'organisation du Wiki
+Étant seul sur le projet, j'ai eu la possibilité de me fixer des une structure et une marche à suivre pour chacun des différents services.<br/>
 Le wiki est assez simple d'utilisation grâce à l'outil de sidebar proposé par Github, celle-ci permet une navigation rapide parmi les différents services ainsi que les différentes étapes de chacun de ces services. <br/>
 Une page Home est également prévue afin de présenter la répartition des différentes étapes du projet.<br/>
 
@@ -41,3 +42,88 @@ Voici l'aperçu de l'extension Docker dans VS Code pour le service par exemple :
 * Finalement, je teste l'accessibilité et le bon fonctionnement de mes services au moyen de différentes commandes ou de son accessibilité via des navigateurs.
 
 Tout au long du développement des différents services de ce projet, j'utiliserai l'extension Docker de VS Code qui facilite grandement le travaille dans les containers. Effectivement, on peut facilement se connecter à ces derniers et visualiser les différents fichiers de configurations afin de vérifier que ces derniers soient bien présents. Ainsi, cette extension apporte un réel support visuel aux containers Docker et leurs configurations.
+
+## Suivi d'avancement des différentes étapes
+### Base de données
+- [X] La base de données SQL est configurée et fonctionnelle, prête à être utilisée pour les connexions du site b2b.
+### Service DNS
+- [X] DNS mis en place et accessible. Ce service est primordial pour le bon fonctionnement des autres services.
+### Service Web
+- [X] Mise en place du service Apache
+- [X] Mise en place du site statique sur le serveur Apache,
+- [X] Mise en place du site dynamique sur le serveur Apache,
+- [X] Accessibilité des deux sites via l'adresse IP,
+- [X] Délégation du DNS pour les deux sites,
+- [X] Accessibilité des deux sites via leurs sous-domaines respectifs,
+- [X] Génération et configuration du certificat SSL pour les deux sites,
+- [X] Accessibilité des deux sites via le protocole HTTPS.
+
+## Organisation du VPS
+Étant seul à réaliser les différents services, j'ai intégré les différents services uniquement sur mon VPS.<br/>
+Nous retrouvons les différents services dans le dossier /home/ubuntu. Voici un schéma des différents services intégrés sur mon VPS : 
+
+## Présentation des Dockerfiles
+### Service DNS
+Ce fichier permet d'indiquer à Docker comment configurer correctement l'image test_dns.
+``` docker 
+FROM ubuntu:20.04
+RUN apt update && apt upgrade -y 
+RUN apt install bind9 bind9utils bind9-doc dnsutils -y
+RUN apt install -y systemctl
+EXPOSE 53/udp
+EXPOSE 53/tcp
+COPY named.conf.local /etc/bind
+COPY named.conf.options /etc/bind
+COPY mes-b1.ephec-ti.be /etc/bind
+CMD ["named", "-g"]
+```
+On retrouve ainsi dans ce fichier 
+* L'image sur laquelle nous allons nous baser (ici Ubuntu 20.04),
+* Le lancement de commandes pour mettre à jour les différents paquets ainsi que pour l'installation de bind9 et des différents outils,
+* La récupération et le copiage des fichiers de configurations dans les bons répertoires docker,
+* L'exposition du port 53,
+* Une commande nécessaire pour le bon fonctionnement du container.
+
+### Web 
+``` docker
+FROM php:7.2-apache 
+
+RUN apt update -y && apt upgrade -y
+RUN docker-php-ext-install mysqli && docker-php-ext-enable mysqli
+RUN apt install openssl
+
+COPY Config/www.mes-b1.ephec-ti.be.conf /etc/apache2/sites-available
+COPY Config/b2b.mes-b1.ephec-ti.be.conf /etc/apache2/sites-available
+
+RUN ln -s /etc/apache2/sites-available/www.mes-b1.ephec-ti.be.conf /etc/apache2/sites-enabled
+RUN ln -s /etc/apache2/sites-available/b2b.mes-b1.ephec-ti.be.conf /etc/apache2/sites-enabled
+
+RUN mkdir /var/www/www.mes-b1.ephec-ti.be
+RUN mkdir /var/www/b2b.mes-b1.ephec-ti.be
+
+COPY /Code_Sites/www/index.html /var/www/www.mes-b1.ephec-ti.be
+COPY /Code_Sites/b2b/index.php /var/www/b2b.mes-b1.ephec-ti.be
+
+COPY /Certificats/cert.pem /etc/ssl/certs/cert.pem
+COPY /Certificats/cert-key.pem /etc/ssl/certs/cert-key.pem
+
+RUN a2enmod ssl          
+RUN service apache2 start
+```
+
+Ainsi, nous retrouvons dans ce fichier : 
+* L'image sur laquelle nous allons nous baser, ici php 7.2-apache,
+* L'installation de certains outils nécessaires pour la bonne connexion à la base de données ou l'utilisation de openssl pour la sécurisation du service,
+* La mise en place de la configuration des deux sites sur le serveur,
+* Le placement du code source des deux sites sur le serveur,
+* La mise en place des certificats des sites sur le serveur,
+* Le démarrage d'Apache et du service SSL.
+
+## Commandes utiles 
+Pour la bonne implémentation de nouveaux services, il est parfois nécessaire de stopper, lister ou visualiser les services déjà mis en service. Pour ce faire, différentes commandes peuvent être utilisées : 
+* Si je souhaite arrête le service courant, je dois me situer dans le répertoire du service et lancer la commande `docker stop`,
+* Si je souhaite arrêter un service spécifique, je peux : 
+    * Soit utiliser le nom du container via la commande `docker rm __nomContainer__`,
+    * Soit utiliser le nom de l'image via la commande `docker rmi __nomImage__`.
+* Si je souhaite lister les différentes images créées, je peux utiliser la commande `docker images`,
+* Si je souhaite lister les différentes containers créés, je peux utiliser la commande `docker ps`
