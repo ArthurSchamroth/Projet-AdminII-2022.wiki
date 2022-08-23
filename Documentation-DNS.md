@@ -84,9 +84,19 @@ options {
 Nous aurions pu ici fusionner les deux fichiers named.conf mais nous avons décidé de les diviser pour plus de clarté et de lisibilité.
 
 ## Documentation relative à la modification du service 
-### Ajout d'une machine et d'une zone
+### Ajout d'une machine/élément et d'une zone
 Afin de modifier/ajouter/supprimer une machine faisant partie du sous-domaine, il est nécessaire de modifier/supprimer ou d'ajouter des ressources records dans le fichier de zone "mes-b2.ephec-ti.be". Si nous voulons par exemple ajouter le site test.ephec-ti.be qui correspond à l'adresse IP 1.2.3.4, il faut ajouter test IN A 1.2.3.4 dans ce fichier de zone (le A correspond ici au fait qu'il s'agisse d'une adresse Ipv4).<br/>
-Après avoir modifié le fichier de zone, il est important de mettre à jour le Serial, soit de l'incrémenter de un, soit de le mettre à la date du jour. <br/>
+Après avoir modifié le fichier de zone, il est important de mettre à jour le Serial, soit de l'incrémenter de un, soit de le mettre à la date du jour.
+
+### Mise à jour du service
+Si une mise à jour de Bind venait à être effectuée, il est conseillé d'effectuer une sauvegarde du dossier contenant les configurations actuelles via la commande `mv /etc/bind /etc/bind.pack`. Ensuite, nous pouvons effectuer la mise à jour via les commandes `sudo apt update && sudo apt upgrade` et `apt-get install bind9`. Il suffit à présent de relancer le service via `service bind9 restart`.<br/>
+À présent, si nous devons effectuer une mise à jour globale de l'OS, deux solutions s'offrent à nous : 
+* Soit, nous changerions et reconstruirions l'image dans le Dockerfile,
+* Soit, nous utiliserions la commande `sudo do-release-upgrade`. 
+
+## Troubleshooting
+Afin de vérifier la bonne configuration du service, je vous renvoie vers les commandes à utiliser dans la section [Configuration DNS](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Configuration-DNS). Ces commandes permettront de vérifier que tout est correctement intégré et mis en place dans ce service. <br/>
+Néanmoins, il faut savoir que si ces commandes ne fournissent pas suffisamment d'informations lors de la rencontre d'une erreur ou d'un bug, tous les logs du services se situent dans le répertoire "/var/log/".
 
 _Schamroth Arthur_
 
