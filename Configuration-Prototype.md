@@ -60,7 +60,7 @@ Tout au long du développement des différents services de ce projet, j'utiliser
 
 ## Organisation du VPS
 Étant seul à réaliser les différents services, j'ai intégré les différents services uniquement sur mon VPS.<br/>
-Nous retrouvons les différents services dans le dossier /home/ubuntu. Voici un schéma des différents services intégrés sur mon VPS : 
+Nous retrouvons ainsi une zone DMZ et un intranet. La DMZ est ici composée du service Web et du service DNS tandis que l'intranet est uniquement composé 
 
 ## Présentation des Dockerfiles
 ### Service DNS
