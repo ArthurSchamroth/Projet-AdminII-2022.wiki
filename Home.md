@@ -5,7 +5,7 @@
 ### Lien vers le DockerHub : 
 
 ## Répartition des tâches
-
+Étant finalement seul pour ce projet, j'ai dû me redistribuer les services.
 
 | Service | Analyse | Configuration | Documentation  | Sécurisation | Date Réalisation   |
 | ------- | ------- | ------------- | -------------- | ------------ | ------------------ |
