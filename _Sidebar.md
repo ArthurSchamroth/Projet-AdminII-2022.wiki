@@ -1,6 +1,7 @@
 # Wiki
-* ## [Home](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki)
-* ## [Article Z-Wave - Arthur Schamroth](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki)
+* [Home](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki)
+* [Article Z-Wave - Arthur Schamroth](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki)
+* [Présentation du réseau de l'entreprise](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Sch%C3%A9ma-R%C3%A9seau-de-l'entreprise)
 # A) Service DNS
 * [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-DNS)
 * [Etat de configuration du service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Configuration-DNS)
@@ -18,4 +19,4 @@
 # E) VoIP
 * [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-VoIP)
 # F) Gestion du Prototype
-* [Configuration] 
+* [Configuration du prototype](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Configuration-Prototype)
