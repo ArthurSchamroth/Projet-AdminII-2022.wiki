@@ -15,7 +15,7 @@ Une fois placé dans le répertoire /etc/bind dans le shell du container, nous p
 ### Vérification de la connectivité
 Depuis n'importe quel PC, le service DNS devrait pouvoir être accessible pour vérifier celà, nous pouvons utiliser les commandes 
 * `dig www.mes-b1.ephec-ti.be`, pour vérifier la connectivité au site www,
-* `dig b2b.mes-b1.ephec-ti.be`, pour vérifier la connectivité au site b2b.
+* `dig b2b.mes-b1.ephec-ti.be`, pour vérifier la connectivité au site b2b. <br/>
 Néanmoins, si la connectivité venait à ne pas fonctionner comme prévu, nous pouvons effectuer ces deux commandes en remplaçant peut préciser l'adresse du DNS, `@51.178.45.190 b2b.mes-b1.ephec-ti.be`, si cette commande renvoie une réponse, nous pouvons supposer qu'une erreur de délégation a alors eu lieu.
 
 ## Délégation du DNS
