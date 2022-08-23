@@ -13,21 +13,9 @@
 * [Sécurisation du service]
 # C) Service Mail
 * [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-Mail)
-* [Etat de configuration du service]
-* [Documentation du service]
-* [Sécurisation du service]
 # D) Services Internes
 * [Analyse Intranet](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-Intranet)
-* [Etat de configuration du service]
-* [Documentation du service]
-* [Sécurisation du service]
 # E) VoIP
 * [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-VoIP)
-* [Etat de configuration du service]
-* [Documentation du service]
-* [Sécurisation du service]
 # F) Gestion du Prototype
-* [Analyse et schéma]
 * [Configuration] 
-* [Documentation du service]
-* [Sécurisation du service]
