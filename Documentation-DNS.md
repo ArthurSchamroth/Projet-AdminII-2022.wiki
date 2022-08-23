@@ -96,7 +96,12 @@ Si une mise à jour de Bind venait à être effectuée, il est conseillé d'effe
 
 ## Troubleshooting
 Afin de vérifier la bonne configuration du service, je vous renvoie vers les commandes à utiliser dans la section [Configuration DNS](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Configuration-DNS). Ces commandes permettront de vérifier que tout est correctement intégré et mis en place dans ce service. <br/>
-Néanmoins, il faut savoir que si ces commandes ne fournissent pas suffisamment d'informations lors de la rencontre d'une erreur ou d'un bug, tous les logs du services se situent dans le répertoire "/var/log/".
+Depuis n'importe quel PC, le service DNS devrait pouvoir être accessible pour vérifier celà, nous pouvons utiliser les commandes 
+* `dig www.mes-b1.ephec-ti.be`, pour vérifier la connectivité au site www,
+* `dig b2b.mes-b1.ephec-ti.be`, pour vérifier la connectivité au site b2b. <br/><br/>
+Néanmoins, si la connectivité venait à ne pas fonctionner comme prévu, nous pouvons effectuer ces deux commandes en remplaçant peut préciser l'adresse du DNS, `@51.178.45.190 b2b.mes-b1.ephec-ti.be`, si cette commande renvoie une réponse, nous pouvons supposer qu'une erreur de délégation a alors eu lieu. <br/>
+
+Néanmoins, il faut savoir que si ces commandes ne fournissent pas suffisamment d'informations lors de la rencontre d'une erreur ou d'un bug, tous les logs du services se situent dans le répertoire "/var/log/". <br/>
 
 _Schamroth Arthur_
 
