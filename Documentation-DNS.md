@@ -94,14 +94,37 @@ Si une mise à jour de Bind venait à être effectuée, il est conseillé d'effe
 * Soit, nous changerions et reconstruirions l'image dans le Dockerfile,
 * Soit, nous utiliserions la commande `sudo do-release-upgrade`. 
 
-## Troubleshooting
+## Troubleshooting et erreurs trouvées
 Afin de vérifier la bonne configuration du service, je vous renvoie vers les commandes à utiliser dans la section [Configuration DNS](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Configuration-DNS). Ces commandes permettront de vérifier que tout est correctement intégré et mis en place dans ce service. <br/>
 Depuis n'importe quel PC, le service DNS devrait pouvoir être accessible pour vérifier celà, nous pouvons utiliser les commandes 
 * `dig www.mes-b1.ephec-ti.be`, pour vérifier la connectivité au site www,
 * `dig b2b.mes-b1.ephec-ti.be`, pour vérifier la connectivité au site b2b. <br/><br/>
 Néanmoins, si la connectivité venait à ne pas fonctionner comme prévu, nous pouvons effectuer ces deux commandes en remplaçant peut préciser l'adresse du DNS, `@51.178.45.190 b2b.mes-b1.ephec-ti.be`, si cette commande renvoie une réponse, nous pouvons supposer qu'une erreur de délégation a alors eu lieu. <br/>
+Également, une erreur assez simple à corriger que j'ai rencontré durant mes configuration est l'oubli de certains caractères dans des fichiers de configuration. Par exemple, il est très important de bien mettre un '.' à la fin du domaine que l'on configure dans le fichier de zone, sans cela, la configuration peut ne pas fonctionner.
+``` docker
+;
+; BIND data file for mes-b1.ephec-ti.be. zone
+;
+;$ORIGIN mes-b1.ephec-ti.be.
+$TTL 604800
+@       IN      SOA     !!! ns.mes-b1.ephec-ti.be. !!! a.schamroth.students.ephec.be. (
+                        1           ; Serial
+                        604800      ; Refresh
+                        86400       ; Retry
+                        2419200     ; Expire
+                        604800 )    ; Negative Cache TTL
 
-Néanmoins, il faut savoir que si ces commandes ne fournissent pas suffisamment d'informations lors de la rencontre d'une erreur ou d'un bug, tous les logs du services se situent dans le répertoire "/var/log/". <br/>
+@          IN      NS      ns.mes-b1.ephec-ti.be.
+
+ns          IN      A       51.178.45.190
+@           IN      A       51.178.45.190
+
+www         IN      A       51.178.45.190
+b2b         IN      A       51.178.45.190
+db          IN      A       51.178.45.190
+```
+
+Néanmoins, il faut savoir que si ces commandes ne fournissent pas suffisamment d'informations lors de la rencontre d'une erreur ou d'un bug, tous les logs du services se situent dans le répertoire "/var/log/" ou peuvent être obtenue via la commande `docker logs *nom du container* (ici DNS)`. <br/>
 
 _Schamroth Arthur_
 
