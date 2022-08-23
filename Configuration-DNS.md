@@ -24,4 +24,9 @@ mes-b1.ephec-ti.be.          IN NS                          ns.mes-b1.ephec-ti.b
 ns.mes-b1.ephec-ti.be.       IN A                           51.178.45.190 ; 
 ```
 
+## Conclusion sur les fonctionnalités
+Le service est correctement implémenté, il répond aux différentes attentes d'un tel service. Il est joignable via le port 53 en UDP et TCP, la délégation est correctement implémentée dans la zone parent, il est joignable depuis n'importe quelle console via un dig.<br/>
+![image](https://user-images.githubusercontent.com/49406566/186129118-bdee9c63-36ee-4568-8de3-85b2b4e47157.png)<br/>
+Le service ne fonctionne cependant pas en IPv6.
+
 _Schamroth Arthur_
