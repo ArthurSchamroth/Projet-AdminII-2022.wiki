@@ -8,7 +8,7 @@
 * [Sécurisation du service]
 # B) Service Web Public
 * [Analyse Web](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-Web)
-* [Etat de configuration du service]
+* [Etat de configuration du service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Configuration-Web)
 * [Documentation du service]
 * [Sécurisation du service]
 # C) Service Mail
