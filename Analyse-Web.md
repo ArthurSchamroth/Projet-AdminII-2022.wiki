@@ -23,46 +23,4 @@ La plus grande différence entre Apache et nginx repose sur le design architectu
 
 
 ## Solution choisie
-La solution pour laquelle nous avons optée sera la solution Nginx. Nginx est réputé pour ses performances et sa faible consommation mémoire. Cela vient de son architecture : au lieu de dédier un processus ou un thread pour traiter chaque requête, il utilise un modèle événementiel. Cela lui permet notamment de tenir un grand nombre de connexions simultanées sans voir sa consommation mémoire s'envoler, des sites populaire comme github, wordpress l'ont choisi pour cette raison. Il est aussi l'un des serveurs web les plus populaire, qui permet de gérer un site web sécurisé sans trop de problèmes.
-
-## Installation
-Installez l'image:
-
-$ docker pull nginx
-
-Créer notre image docker avec ubuntu et nginx d'installer grace au Dockerfile
-
-$ docker build -t webserver .
-
-Démarrer l'image docker web
-
-$ docker run -it --rm -d -p 8080:80 --name web webserver
-
-Redémarrer le service nginx
-
-$ docker exec -it web service nginx restart
-
-source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/) (https://www.docker.com/blog/how-to-use-the-official-nginx-docker-image/)
-
-## Étapes de la configuration
-Étapes de configuration :
-
-* installer ubuntu et nginx
-
-* créer un fichier pour chaque site dans /etc/nginx/html
-
-* copier les fichiers html / css / ... dans le fichier du site
-
-* copier le fichier nginx.conf dans le fichier /etc/nginx/nginx.conf
-
-* création de la base de données
-
-* Mise en place du service php
-
-* installer et configurer le serveur MySQL
-
-* mettre/changer mot de passe
-
-* enlever l'accès anonyme
-
-* enlever l'accès root depuis d'autre utilisateur
+La solution pour laquelle nous avons optée sera la solution Apache.
