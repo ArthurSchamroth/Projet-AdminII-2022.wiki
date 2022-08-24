@@ -8,6 +8,14 @@ L'attaque de l'homme du milieu, ou man in the middle, consiste à se placer entr
 L'attaque par injection SQL consiste à venir injecter des requêtes SQL dans des champs non prévus à cet effet. Une fois la requête envoyée, l'attaquant obtient ainsi des informations et des retours qu'il n'est pas censé obtenir.
 
 ### Contre-mesures à ces différentes attaques
+#### Récupération de données sensibles
+Une erreur récurrente est de laisser des informations sensibles dans le repository du projet, ces informations peuvent être utilisées par des personnes malveillantes pour accéder à un service, une base de données par exemple, pour y soutirer des informations.<br/>
+Dans l'exemple ci-dessous nous retrouvons une section du code PHP dans laquelle nous établissons la liaison entre le site et la base de données, pour des raisons de sécurité nous n'avons pas fourni au repository Github le nom du serveur, le mot de passe ou encore le nom de la base de données.
+![image](https://user-images.githubusercontent.com/49406566/186405355-9cab9452-ab4b-4f16-bf19-e98ff8f42c8f.png)
+
+Le fait de retirer ces informations sensibles de tous les fichiers présents dans le repository représente dores et déjà une sécurité non négligeable. 
+
+### Man in the middle et DOS 
 Il est relativement compliqué de détecter une attaque de type DOS car il faudrait facilement savoir différencier une requête normale d'une requête envoyée par un attaquant. La mise en place de pares-feux pourraient limiter le nombre d'attaques mais elles ne seraient néanmoins pas totalement stoppées.<br/>
 Nous pouvons également mettre en place un protocole de sécurisation pour se prémunir d'un attaque de l'homme du milieu, le protocole SSL et donc l'HTTPS.<br/>
 Voici les différentes étapes à suivre pour l'installation d'un certificat SSL valide : 
@@ -37,5 +45,12 @@ Le site statique :
 
 ![image](https://user-images.githubusercontent.com/49406566/186391239-3cb9d31b-4918-4126-beb0-5b032232a562.png)
 
+#### Injection SQL
+Une protection assurant la sécurité d'une requête SQL dans tout type de liaison à une base de données mySql est de séparer les données de la ligne de commande même. Voici une capture d'écran pour mieux illustrer la chose : 
+![image](https://user-images.githubusercontent.com/49406566/186406215-f7a9ae1c-dd3d-4c15-bb3d-51695e9f42c8.png)
 
+Ici, nous voyons plusieurs étapes sont effectuées pour assurer le bon envoi et la bonne compréhension de la requête : 
+1. Vérification du formulaire, cette étape permet de vérifier que tous les champs sont correctement complétés. Ici, ils ne servent qu'à vérifier qu'une valeur a correctement été introduite dans les champs, néanmoins, il est sans aucun doute possible de pousser la vérification des champs plus loin pour s'assurer que les champs sont complétés avec une valeur valide.
+2. Une fois le formulaire vérifié, on récupère les différentes données entrées dans ce dernier,
+3. Une fois les données récupérées, on va préparer une première la requête SQL SANS fournir les données récupérées
 _Schamroth Arthur_
