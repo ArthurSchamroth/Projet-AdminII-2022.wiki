@@ -6,7 +6,7 @@
 * [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-DNS)
 * [Etat de configuration du service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Configuration-DNS)
 * [Documentation du service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Documentation-DNS)
-* [Sécurisation du service]
+* [Sécurisation du service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/S%C3%A9cu-DNS)
 # B) Service Web Public
 * [Analyse Web](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-Web)
 * [Etat de configuration du service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Configuration-Web)
