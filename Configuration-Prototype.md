@@ -127,3 +127,5 @@ Pour la bonne implémentation de nouveaux services, il est parfois nécessaire d
     * Soit utiliser le nom de l'image via la commande `docker rmi __nomImage__`.
 * Si je souhaite lister les différentes images créées, je peux utiliser la commande `docker images`,
 * Si je souhaite lister les différentes containers créés, je peux utiliser la commande `docker ps`
+
+_Schamroth Arthur_
