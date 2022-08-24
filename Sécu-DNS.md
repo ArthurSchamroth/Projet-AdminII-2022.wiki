@@ -59,3 +59,5 @@ zone "mes-b1.ephec-ti.be" {
 ```
 
 6. Dernièrement, il est nécessaire de relancer le service Bind via la commande `service named restart`.
+
+_Schamroth Arthur_
