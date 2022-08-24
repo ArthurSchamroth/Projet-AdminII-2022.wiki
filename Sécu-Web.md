@@ -6,6 +6,8 @@ L'attaque DOS, ou dénis de service, consiste à envoyer un grand nombre de requ
 L'attaque de l'homme du milieu, ou man in the middle, consiste à se placer entre deux entités communicantes afin d'intercepter des données. Ces données pourront être récupérées et/ou modifiées par l'attaquant.
 ### Injection SQL
 L'attaque par injection SQL consiste à venir injecter des requêtes SQL dans des champs non prévus à cet effet. Une fois la requête envoyée, l'attaquant obtient ainsi des informations et des retours qu'il n'est pas censé obtenir.
+### Attaque XSS
+Également appelée cross-site scripting, l'attaque XSS consiste à intégrer du site html ou javascript dans des failles de sécurité d'un site. Cette attaque peut être unique ou bien alors être stockée dans le script d'un site ou dans la base de données pour que cette attaque subvienne à chaque visite sur le site.
 
 ### Contre-mesures à ces différentes attaques
 #### Récupération de données sensibles
@@ -15,7 +17,7 @@ Dans l'exemple ci-dessous nous retrouvons une section du code PHP dans laquelle 
 
 Le fait de retirer ces informations sensibles de tous les fichiers présents dans le repository représente dores et déjà une sécurité non négligeable. 
 
-### Man in the middle et DOS 
+#### Man in the middle et DOS 
 Il est relativement compliqué de détecter une attaque de type DOS car il faudrait facilement savoir différencier une requête normale d'une requête envoyée par un attaquant. La mise en place de pares-feux pourraient limiter le nombre d'attaques mais elles ne seraient néanmoins pas totalement stoppées.<br/>
 Nous pouvons également mettre en place un protocole de sécurisation pour se prémunir d'un attaque de l'homme du milieu, le protocole SSL et donc l'HTTPS.<br/>
 Voici les différentes étapes à suivre pour l'installation d'un certificat SSL valide : 
@@ -58,5 +60,16 @@ Ici, nous voyons plusieurs étapes sont effectuées pour assurer le bon envoi et
 5. Enfin, nous exécutons la requête SQL complète avec ses paramètres.
 
 Ainsi, le fait d'utiliser les données récupérées comme de simples paramètres de requête et non pas comme un élément direct de la requête permet de "conserver" leur état de données et ainsi de ne pas les utiliser comme des requêtes à part entière.
+
+#### XSS
+La manière la plus simple de se protéger d'une attaque XSS, consiste en la mise en place d'une en-tête X-XSS-Protection dans le fichier de configuration apache2.conf, afin que les deux sites jouissent directement de cette sécurité.<br/>
+Pour ce faire, il suffit d'ajouter les lignes suivantes dans ce dernier : 
+```
+<IfModule mod_headers.c>
+Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+```
+Une fois ces nouvelles lignes sauvegardées, il suffit d'effectuer un rechargement du service apache avec la commade `service apache2 reload`.<br/>
+Cette solution n'est pas une solution ultime aux attaques de corss-site scripting, néanmoins, elle limite déjà le nombre de ces dernières.
 
 _Schamroth Arthur_
