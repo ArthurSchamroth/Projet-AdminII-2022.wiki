@@ -24,7 +24,10 @@ Il est également important de se renseigner sur la compatibilité de produits i
 ![image](https://user-images.githubusercontent.com/49406566/186449411-1f2eb449-0a9e-4da2-af33-5fcd39d9e531.png)
 
 Il est donc primordial de s'assurer de la bonne compatibilité des produits si ceux-ci proviennent de pays étrangers (en Europe, la majorité des pays sont sur la même fréquence (CEPT dans l'image ci-dessus, 868.4 MHz).<br/>
-Le fait d'avoir également une plage de fréquence isolée du Wifi et du réseau 4G représente d'un coté un avantage mais également un inconvénient car le débit maximal de communication s'élève à 100kB/s, ce qui peut empêcher certains services de fonctionner comme des sonnettes connectées. 
+Le fait d'avoir également une plage de fréquence isolée du Wifi et du réseau 4G représente d'un coté un avantage mais également un inconvénient car le débit maximal de communication s'élève à 100kB/s, ce qui peut empêcher certains services de fonctionner comme des sonnettes connectées. <br/>
+Voici la carte des pays dans lesquels nous retrouvons aujourd'hui des produits équipé de Z-Wave.
+![image](https://user-images.githubusercontent.com/49406566/186467245-7640a855-00fa-4281-9fb9-ac1e06ac89a0.png)
+
 
 # Comment fonctionne ce protocole
 Tous les services Z-Wave sont connectés à un "Hub" général qui va gérer l'ensemble du réseau.<br/>
