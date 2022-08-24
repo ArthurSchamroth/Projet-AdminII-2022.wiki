@@ -62,7 +62,7 @@ zone "mes-b1.ephec-ti.be" {
 
 6. Dernièrement, il est nécessaire de relancer le service Bind via la commande `service named restart`.
 
-Pour vérifier le bon fonctionnement du DNSSec, nous pouvons utiliser un outil comme MXToolbox qui va vérifier l'authenticité et la validité du DNSSec.
+Pour vérifier le bon fonctionnement du DNSSec, nous pouvons utiliser un outil comme MXToolbox qui va vérifier l'authenticité et la validité du DNSSec.<br/>
 ![image](https://user-images.githubusercontent.com/49406566/186369656-6e52c9ba-41a0-455b-9128-1f9842f47e04.png)
 
 
