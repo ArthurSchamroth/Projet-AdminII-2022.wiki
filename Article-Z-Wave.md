@@ -64,6 +64,13 @@ La couche applicative permet également d'assurer une communication chiffrée en
 
 La couche applicative est ainsi primordiales pour le bon envoi des requêtes ainsi que la sécurisation de ces dernières.
 
-
-
+# Bibliographie
+1. [Journal du Net](https://www.journaldunet.fr/web-tech/dictionnaire-de-l-iot/1440712-z-wave-caracteristiques-et-evolution-du-reseau/)
+2. [Planète Domotique](https://www.planete-domotique.com/blog/2019/11/15/top-10-z-wave/)
+3. [Wikipédia](https://fr.wikipedia.org/wiki/Z-Wave)
+4. [Homey](https://homey.app/fr-be/wiki/quest-ce-que-z-wave/)
+5. [Diamond Connect](https://connect.ed-diamond.com/MISC/misc-082/la-securite-du-protocole-z-wave)
+6. [Clemovernet](https://clemovernet.wordpress.com/2015/08/05/z-wav-debuter-controleur-en-cs/)
+7. [Vidéo Youtube](https://www.youtube.com/watch?v=k2qOh1O5tug&ab_channel=EverythingSmartHome)
+8. [Silicon Labs](https://www.silabs.com/wireless/z-wave/global-regions)
 
