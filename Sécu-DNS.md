@@ -48,7 +48,9 @@ mv /etc/bind/keys/Kmes-b1.ephec-ti.be.+008+XXXXX.private /etc/bind/keys/mes-b1.e
 ```
 Les XXXXX doivent ici être remplacés par les chiffres générés lors de la création des clés.
 
-4. À présent, il est nécessaire signer la zone via la commande `dnssec-signzone -e20221020030000 -t -g -k ./mes-b1.ephec-ti.be.ksk.key -o mes-b1.ephec-ti.be ../mes-b1.ephec-ti.be ./mes-b1.ephec-ti.be.zsk.key`
+4. À présent, il est nécessaire signer la zone via la commande `dnssec-signzone -e20221020030000 -t -g -k ./mes-b1.ephec-ti.be.ksk.key -o mes-b1.ephec-ti.be ../mes-b1.ephec-ti.be ./mes-b1.ephec-ti.be.zsk.key`. <br/>
+Si l'opération s'est correctement déroulée, on obtient une réponse identique au screen ci-dessous : 
+![image](https://user-images.githubusercontent.com/49406566/186369326-e1de9960-56cd-4e7a-9eb3-e3b6efc0d332.png)
 
 5. Il faut maintenant modifier le fichier de zone en y ajoutant le .signed 
 ```
@@ -59,5 +61,9 @@ zone "mes-b1.ephec-ti.be" {
 ```
 
 6. Dernièrement, il est nécessaire de relancer le service Bind via la commande `service named restart`.
+
+Pour vérifier le bon fonctionnement du DNSSec, nous pouvons utiliser un outil comme MXToolbox qui va vérifier l'authenticité et la validité du DNSSec.
+![image](https://user-images.githubusercontent.com/49406566/186369656-6e52c9ba-41a0-455b-9128-1f9842f47e04.png)
+
 
 _Schamroth Arthur_
