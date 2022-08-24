@@ -47,10 +47,16 @@ Le site statique :
 
 #### Injection SQL
 Une protection assurant la sécurité d'une requête SQL dans tout type de liaison à une base de données mySql est de séparer les données de la ligne de commande même. Voici une capture d'écran pour mieux illustrer la chose : 
+
 ![image](https://user-images.githubusercontent.com/49406566/186406215-f7a9ae1c-dd3d-4c15-bb3d-51695e9f42c8.png)
 
 Ici, nous voyons plusieurs étapes sont effectuées pour assurer le bon envoi et la bonne compréhension de la requête : 
 1. Vérification du formulaire, cette étape permet de vérifier que tous les champs sont correctement complétés. Ici, ils ne servent qu'à vérifier qu'une valeur a correctement été introduite dans les champs, néanmoins, il est sans aucun doute possible de pousser la vérification des champs plus loin pour s'assurer que les champs sont complétés avec une valeur valide.
 2. Une fois le formulaire vérifié, on récupère les différentes données entrées dans ce dernier,
-3. Une fois les données récupérées, on va préparer une première la requête SQL SANS fournir les données récupérées
+3. Une fois les données récupérées, on va préparer la requête SQL SANS fournir les données récupérées,
+4. Nous allons ensuite fournir les données récupérées en tant que paramètre de la requête, en précisant le type de chacune de ces variables,
+5. Enfin, nous exécutons la requête SQL complète avec ses paramètres.
+
+Ainsi, le fait d'utiliser les données récupérées comme de simples paramètres de requête et non pas comme un élément direct de la requête permet de "conserver" leur état de données et ainsi de ne pas les utiliser comme des requêtes à part entière.
+
 _Schamroth Arthur_
