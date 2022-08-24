@@ -1,6 +1,6 @@
 # Wiki
 * [Home](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki)
-* [Article Z-Wave - Arthur Schamroth](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki)
+* [Article Z-Wave - Arthur Schamroth](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Article-Z-Wave)
 * [Présentation du réseau de l'entreprise](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Sch%C3%A9ma-R%C3%A9seau-de-l'entreprise)
 # A) Service DNS
 * [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-DNS)
