@@ -11,7 +11,7 @@
 * [Analyse Web](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-Web)
 * [Etat de configuration du service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Configuration-Web)
 * [Documentation du service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Documentation-Web)
-* [Sécurisation du service]
+* [Sécurisation du service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/S%C3%A9cu-Web)
 # C) Service Mail
 * [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-Mail)
 # D) Services Internes
