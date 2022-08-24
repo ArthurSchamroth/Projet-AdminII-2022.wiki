@@ -70,6 +70,11 @@ Header set X-XSS-Protection "1; mode=block"
 </IfModule>
 ```
 Une fois ces nouvelles lignes sauvegardées, il suffit d'effectuer un rechargement du service apache avec la commade `service apache2 reload`.<br/>
-Cette solution n'est pas une solution ultime aux attaques de corss-site scripting, néanmoins, elle limite déjà le nombre de ces dernières.
+Cette solution n'est pas une solution ultime aux attaques de corss-site scripting, néanmoins, elle limite déjà le nombre de ces dernières.<nr/>
+
+#### Fail2ban
+Un outil également assez utile en ce qui concerne la sécurisation d'un serveur web et l'outil "Fail2ban". Il est très simplement installable via la commande `apt-get install fail2ban` sur le serveur web. Fail2Ban est un IPS (Intrusion Prevention System), il permet de bloquer un attaquant en se basant sur les logs du service attaqué. Il permet ainsi de se protéger contre des attaques comme : 
+* Les attaques par intrusion de force (brute-force), ces attaques visent directement le serveur et Fail2ban permettent de détecter les tentatives de connexions infructueuses et bloque les adresses IP des attaquants.
+* Les attaques par déni de service, Fail2ban protège ici le serveur en détectant et bloquant les adresses IP à la source de trop nombreuses requêtes d'affilées.
 
 _Schamroth Arthur_
