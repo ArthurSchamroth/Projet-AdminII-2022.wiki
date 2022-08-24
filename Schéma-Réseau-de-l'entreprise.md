@@ -37,4 +37,4 @@ Cette zone du réseau reprend les différentes parties physiques du hangar comme
 ![image](https://user-images.githubusercontent.com/49406566/186281611-baca2683-24d1-4f0e-9327-da576ca03a32.png)
 Nous retrouvons ainsi les zones DMZ et Intranet du premier schéma dans celui-ci. Néanmoins, elles se retrouvons sur un seul et même VPS. Effectivement, le faire d'implémenter le service la mise en place de la base de données qui ne peut se situer hors de l'intranet étant une ressources très sensibles de l'entreprise.
 
-
+_Schamroth Arthur_
