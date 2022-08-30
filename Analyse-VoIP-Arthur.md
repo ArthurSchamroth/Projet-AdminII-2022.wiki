@@ -26,6 +26,12 @@ Il s'agit d'une solution complète répondant aux différentes attentes du clien
 ### Présentation Elastik
 Créé en 2006, Elastik se base sur le service Asterisk et offre un logiciel serveur de communication mettant à disposition différentes fonctions comme des protocoles IPBX, un service d'email, de messagerie, ... Gratuit à des fins personnelles ou commerciales basiques, il permettrait également d'intégrer les différents besoins du projet.
 
+### Présentation de FreePBX
+Il s'agit d'une communauté de développeurs et de contributeurs travaillant sur le fait de rendre plus simples des systèmes de téléphonie initialement compliqué à mettre en place.<br/>
+Il s'agit également d'un interface GUI open-source gérant Asterisk. <br/>
+FreePBX est un composant de FreePBX Distro comprenant un service Asterisk préinstallé dessus.<br/>
+FreePBX est ainsi ici basé sur l'utilisation d'Asterisk, ne représentant ainsi pas une solution complète à nos besoins.<br/>
+Il s'agit également d'un interface GUI open-source gérant Asterisk. 
 
 ## Comparaison des solutions 
 |  Choix   | Chiffrements| Documentation |  Prix   | Appel Vidéo |
