@@ -20,6 +20,6 @@
 * [Analyse Intranet](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-Intranet)
 # E) VoIP
 * [Analyse Service](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-VoIP)
-* [Analyse Service Arthur Schamroth](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-VoIP)
+* [Analyse Service Arthur Schamroth](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Analyse-VoIP-Arthur)
 # F) Gestion du Prototype
 * [Configuration du prototype](https://github.com/ArthurSchamroth/Projet-AdminII-2022/wiki/Configuration-Prototype)
